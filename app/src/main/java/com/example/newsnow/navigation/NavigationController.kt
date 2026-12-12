@@ -18,13 +18,12 @@ import com.example.newsnow.ui.viewmodel.AuthViewModel
 import com.example.newsnow.ui.viewmodel.ChatBotViewModel
 import com.example.newsnow.ui.viewmodel.NewsViewModel
 import com.example.newsnow.ui.viewmodel.SavedArticleViewModel
-import com.example.newsnow.ui.viewmodel.SearchViewModel
 import com.example.newsnow.utlis.PreferenceManager
 
 
 @Composable
 fun NavigationController(modifier: Modifier= Modifier, authViewModel: AuthViewModel, newsViewModel: NewsViewModel
-                         , chatBotViewModel: ChatBotViewModel, searchViewModel: SearchViewModel, startDestination: String,
+                         , chatBotViewModel: ChatBotViewModel, startDestination: String,
                          preferenceManager: PreferenceManager,savedArticleViewModel: SavedArticleViewModel
 ) {
     val navController= rememberNavController()
@@ -44,7 +43,7 @@ fun NavigationController(modifier: Modifier= Modifier, authViewModel: AuthViewMo
             composable("signup") { signUp(modifier,navController,authViewModel) }
             composable("main") { MainScreen(navController) }
             composable("Home") { HomeScreen(navController,newsViewModel,savedArticleViewModel)}
-            composable("Search") { SearchScreen(navController,searchViewModel,newsViewModel,savedArticleViewModel,preferenceManager) }
+            composable("Search") { SearchScreen(navController,newsViewModel,savedArticleViewModel,preferenceManager) }
             composable("Saved") { SavedScreen(navController,savedArticleViewModel) }
             composable("ChatBot") { ChatbotScreen(navController,chatBotViewModel) }
             composable("profile") { ProfileScreen(authViewModel,navController,newsViewModel) }

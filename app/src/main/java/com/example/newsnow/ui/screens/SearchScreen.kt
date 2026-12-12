@@ -54,7 +54,6 @@ import com.example.newsnow.R
 import com.example.newsnow.data.model.NavItem
 import com.example.newsnow.ui.viewmodel.NewsViewModel
 import com.example.newsnow.ui.viewmodel.SavedArticleViewModel
-import com.example.newsnow.ui.viewmodel.SearchViewModel
 import com.example.newsnow.utlis.NetworkResponse
 import com.example.newsnow.utlis.PreferenceManager
 import kotlin.collections.forEach
@@ -64,7 +63,7 @@ import kotlin.text.isNotEmpty
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun SearchScreen(navController: NavController, searchViewModel: SearchViewModel, newsViewModel: NewsViewModel,savedArticleViewModel: SavedArticleViewModel,preferenceManager: PreferenceManager) {
+fun SearchScreen(navController: NavController, newsViewModel: NewsViewModel,savedArticleViewModel: SavedArticleViewModel,preferenceManager: PreferenceManager) {
     val navItemList = listOf(
         NavItem("Home", R.drawable.icons8_home),
         NavItem("Search", R.drawable.search_image),

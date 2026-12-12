@@ -7,6 +7,14 @@
         <entry key="Firebase Crashlytics">
           <value>
             <InsightsFilterSettings>
+              <option name="connection">
+                <ConnectionSetting>
+                  <option name="appId" value="com.example.newsnow" />
+                  <option name="mobileSdkAppId" value="1:444324204133:android:17ebeba62a2f02e1ce808c" />
+                  <option name="projectId" value="newsnow-a9aa6" />
+                  <option name="projectNumber" value="444324204133" />
+                </ConnectionSetting>
+              </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
               <option name="timeIntervalDays" value="THIRTY_DAYS" />
               <option name="visibilityType" value="ALL" />

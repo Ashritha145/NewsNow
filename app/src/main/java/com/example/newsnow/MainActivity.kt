@@ -13,7 +13,6 @@ import com.example.newsnow.ui.viewmodel.AuthViewModel
 import com.example.newsnow.ui.viewmodel.ChatBotViewModel
 import com.example.newsnow.ui.viewmodel.NewsViewModel
 import com.example.newsnow.ui.viewmodel.SavedArticleViewModel
-import com.example.newsnow.ui.viewmodel.SearchViewModel
 import com.example.newsnow.utlis.PreferenceManager
 import kotlin.getValue
 
@@ -21,8 +20,6 @@ class MainActivity : ComponentActivity() {
     val authViewModel: AuthViewModel by viewModels()
 
     val chatBotViewModel: ChatBotViewModel by viewModels()
-
-    val searchViewModel: SearchViewModel by viewModels()
 
     val savedArticleViewModel: SavedArticleViewModel by viewModels()
     val newsViewModel: NewsViewModel by viewModels()
@@ -44,7 +41,7 @@ class MainActivity : ComponentActivity() {
         val startDestination=if (onboardingCompleted) "login" else "onboarding"
         setContent {
             Surface(color = MaterialTheme.colorScheme.background) {
-                NavigationController(authViewModel = authViewModel, newsViewModel = newsViewModel,chatBotViewModel=chatBotViewModel,searchViewModel=searchViewModel,startDestination=startDestination, preferenceManager =
+                NavigationController(authViewModel = authViewModel, newsViewModel = newsViewModel,chatBotViewModel=chatBotViewModel,startDestination=startDestination, preferenceManager =
                     preferenceManager,savedArticleViewModel=savedArticleViewModel)
             }
         }

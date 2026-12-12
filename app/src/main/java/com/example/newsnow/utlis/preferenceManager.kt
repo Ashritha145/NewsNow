@@ -12,13 +12,12 @@ class PreferenceManager(context: Context,viewModel: AuthViewModel){
     private val sharedPreferences=context.getSharedPreferences("MyPrefs",Context.MODE_PRIVATE)
 
     var username by mutableStateOf(sharedPreferences.getString("username",viewModel.getUserName()))
-    //saves a boolean value to to remember if onBoarding is completed
+    //saves a boolean value  to remember if onBoarding is completed
 
     private val prefs=context.getSharedPreferences("searchPrefs", Context.MODE_PRIVATE)
 
 
     companion object{
-
         private val auth= FirebaseAuth.getInstance()
 
         fun fetchUserId(): String?{
